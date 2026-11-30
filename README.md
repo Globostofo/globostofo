@@ -1,14 +1,23 @@
 <a href="https://globostofo.net"><img src="assets/banner.svg" alt="globostofo_ — I build tools, infrastructure, and soon games." width="100%"></a>
 
-Personal projects, running for real: everything on [globostofo.net](https://globostofo.net) is self-hosted on a Raspberry Pi I run myself.
+I'm a developer building games and tools, all self-hosted on a Raspberry Pi at [globostofo.net](https://globostofo.net).
 
-### Projects
+### Featured projects
 
-- **[Heracles](https://globostofo.net/projects/heracles/)** — My hosting platform on a Raspberry Pi 5: HTTPS proxy, unified accounts, one container per service.
-- **[Brain MCP](https://github.com/Globostofo/brain-mcp)** — An MCP server that gives an AI assistant access to my notes. Every write is a git commit.
-- **[Pantry MCP](https://github.com/Globostofo/pantry-mcp)** — An MCP server for Grocy: food stock, recipes, meal plan and shopping list.
-- **[Heracles Backup](https://github.com/Globostofo/heracles-backup)** — Encrypted, pull-based backups of the Pi. The Pi never gets access to them.
-- **[1 million libc](https://github.com/Globostofo/automatic-generation-of-1-million-libc)** — Generating musl libc variants for software diversity.
+<table>
+<tr>
+<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/Globostofo/jeu-nsi/master/docs/images/gameplay.png" alt="jeu-nsi" width="400"><br><b><a href="https://github.com/Globostofo/jeu-nsi">jeu-nsi</a></b><br>Volley game made with Pygame.</td>
+<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/Globostofo/bronks/main/docs/images/model-loading.png" alt="bronks" width="400"><br><b><a href="https://github.com/Globostofo/bronks">bronks</a></b><br>Tiny C++ graphics library on OpenGL.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/Globostofo/SAE-Space-Invaders/main/docs/images/jeu.png" alt="SAE-Space-Invaders" width="400"><br><b><a href="https://github.com/Globostofo/SAE-Space-Invaders">SAE-Space-Invaders</a></b><br>Space Invaders in C++.</td>
+<td width="50%" valign="top"><b><a href="https://github.com/Globostofo/automatic-generation-of-1-million-libc">automatic-generation-of-1-million-libc</a></b><br>Generation and analysis of libc binary variants (internship, Université de Montréal).</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b><a href="https://github.com/Globostofo/brain-mcp">brain-mcp</a></b><br>MCP server for a git-backed Markdown notes vault.</td>
+<td width="50%"></td>
+</tr>
+</table>
 
 All projects, and my CV: **[globostofo.net](https://globostofo.net)**
 
